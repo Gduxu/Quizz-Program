@@ -1,6 +1,6 @@
-# GoGacha
+# Quizz
 
-Gacha program built with Go
+Quizz program built with Go
 
 ## How to Run
 
@@ -13,10 +13,10 @@ Gacha program built with Go
    go run main.go
    ```
 
-## Psuedocode
+## Pseudocode
 
 ```txt
-program GoGacha
+program Quizz
 kamus 
   blank
 algoritma
