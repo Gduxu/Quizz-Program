@@ -23,3 +23,4 @@ algoritma
   blank
 endprogram
 ```
+<img width="1827" height="3459" alt="flowchart jpg (1)" src="https://github.com/user-attachments/assets/5d3b01a7-a141-4ca8-9ffa-05931aeef1b2" />
